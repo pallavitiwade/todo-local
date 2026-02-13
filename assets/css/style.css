@@ -1,0 +1,14 @@
+body{
+                background: linear-gradient(90deg,#4b004f 0%,#1f3b73 30%,#1c6f8f 55%,#1fa3a3 75%,#22c1c3 100%);
+
+}
+
+#submitbtn{
+    background-color: #1f3b73;
+    color: white;
+}
+
+#updatebtn{
+    background-color:#1c6f8f ;
+    color: white;
+}
